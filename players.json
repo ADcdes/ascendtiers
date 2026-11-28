@@ -815,7 +815,7 @@
       "region": "NA",
       "discordId": "1245385596516700181",
       "uuid": "f0c151abcecf45aaa1fec6d7e1f202c5",
-      "skinUrl": "https://mc-heads.net/avatar/f0c151abcecf45aaa1fec6d7e1f202c5/160",
+      "skinUrl": "https://textures.minecraft.net/texture/66b42029e067e154e1526c609d4f71c6f8e6417bb231551022feaca37fd99df6",
       "restricted": false,
       "restrictReason": null,
       "tiers": {
@@ -827,7 +827,7 @@
       "lastTestedTier": {
         "Vanilla": "LT3"
       },
-      "skinUpdatedAt": "2026-11-28T19:57:52.503Z"
+      "skinUpdatedAt": "2026-11-28T20:57:52.518Z"
     },
     "lantzlantzlantz": {
       "ign": "lantzlantzlantz",
@@ -872,7 +872,7 @@
       "region": "NA",
       "discordId": "946807243762970704",
       "uuid": "7c0c3b939845490e85abf570c3ba9663",
-      "skinUrl": "https://mc-heads.net/avatar/7c0c3b939845490e85abf570c3ba9663/160",
+      "skinUrl": "https://textures.minecraft.net/texture/ede96f92cf7a6c1a555ab776a368a90252671439eaa781dde45e3ec44795915b",
       "restricted": false,
       "restrictReason": null,
       "tiers": {
@@ -884,7 +884,7 @@
       "lastTestedTier": {
         "Vanilla": "HT3"
       },
-      "skinUpdatedAt": "2026-11-28T18:57:39.925Z"
+      "skinUpdatedAt": "2026-11-28T20:57:54.759Z"
     },
     "mxyoooooooooo": {
       "ign": "mxyoooooooooo",
@@ -944,7 +944,7 @@
       "region": "NA",
       "discordId": "1472393448169537738",
       "uuid": "ff07b44c7ac14534b72066398066fd7f",
-      "skinUrl": "https://mc-heads.net/avatar/ff07b44c7ac14534b72066398066fd7f/160",
+      "skinUrl": "https://textures.minecraft.net/texture/ede96f92cf7a6c1a555ab776a368a90252671439eaa781dde45e3ec44795915b",
       "restricted": false,
       "restrictReason": null,
       "tiers": {
@@ -952,7 +952,7 @@
       },
       "lastTestedAt": {},
       "lastTestedTier": {},
-      "skinUpdatedAt": "2026-11-28T19:57:57.757Z"
+      "skinUpdatedAt": "2026-11-28T20:57:57.760Z"
     },
     "feathera": {
       "ign": "Feathera",
@@ -966,8 +966,8 @@
       "lastTestedAt": {},
       "lastTestedTier": {},
       "uuid": "529b80b07caa47429feac140a624ec37",
-      "skinUrl": "https://mc-heads.net/avatar/529b80b07caa47429feac140a624ec37/160",
-      "skinUpdatedAt": "2026-11-28T19:57:58.502Z"
+      "skinUrl": "https://textures.minecraft.net/texture/1bb9311b74fdd89ad2a370601f8568c6f4d257ac8d7ae63bcf3d950a999b5f7c",
+      "skinUpdatedAt": "2026-11-28T20:57:58.504Z"
     }
   }
 }
