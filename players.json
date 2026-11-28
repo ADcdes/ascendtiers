@@ -158,8 +158,8 @@
         "Vanilla": "2026-07-13T20:29:35.460Z"
       },
       "uuid": "22e2c3f7e65647728fbe1c0e6c8eba52",
-      "skinUrl": "https://textures.minecraft.net/texture/570ea5e2a2d2e6b7cc6c8921d2f50da2ea4438b5f5ed3072fa57aeecda7db8ba",
-      "skinUpdatedAt": "2026-10-25T01:59:07.813Z"
+      "skinUrl": "https://textures.minecraft.net/texture/8c9cb3a769b387d72c43a194d4c28fc2688bb030d679eb957ee13e73c1580267",
+      "skinUpdatedAt": "2026-11-27T20:10:39.137Z"
     },
     "nexokek": {
       "ign": "NexoKek",
@@ -174,8 +174,8 @@
         "Vanilla": "2026-06-13T21:13:47.812Z"
       },
       "uuid": "1b20b8f513204122a72af6df68d5fb6d",
-      "skinUrl": "https://textures.minecraft.net/texture/e2af7cec05676128131472cd3830aaca31de06222049f13ba071372275c6854d",
-      "skinUpdatedAt": "2026-11-01T22:35:23.073Z"
+      "skinUrl": "https://textures.minecraft.net/texture/7024a03d29d06aad14d0d6cb56b253def00c6219f40daa77d689815ed01f0a85",
+      "skinUpdatedAt": "2026-11-27T20:10:39.944Z"
     },
     "epicboogs": {
       "ign": "EpicBoogs",
@@ -195,8 +195,8 @@
         "Sword": "LT4"
       },
       "uuid": "76865df06d064a91a32a3641ac7ad5ab",
-      "skinUrl": "https://textures.minecraft.net/texture/76478d7c37468eccb7b9a2fbd56c56ab76d243a423983ed1836e20ab9874cb25",
-      "skinUpdatedAt": "2026-10-25T01:59:10.368Z"
+      "skinUrl": "https://textures.minecraft.net/texture/1f2ba2ad02c9e4a298f6d2b580ac18a626b8ba9ed550965960411fdde59cd7e0",
+      "skinUpdatedAt": "2026-11-27T20:10:40.759Z"
     },
     "nexxxiu": {
       "ign": "nexxxiu",
@@ -211,8 +211,8 @@
         "Sword": "2026-07-14T04:32:04.685Z"
       },
       "uuid": "6762ac03796549d197cea50c91dd13ea",
-      "skinUrl": "https://textures.minecraft.net/texture/6bd2039a689a993d50bd0b2d68fd836f769cdf8428ef545706fdc265fdb5c7af",
-      "skinUpdatedAt": "2026-08-20T20:44:21.217Z"
+      "skinUrl": "https://textures.minecraft.net/texture/90c53354a847a3b6c35cf6a4eeda25441d508bdf7c5a49a3cf159f959252213d",
+      "skinUpdatedAt": "2026-11-27T20:10:41.590Z"
     },
     "ominousmeow": {
       "ign": "ominousmeow",
@@ -345,8 +345,8 @@
         "Mace": "LT4"
       },
       "uuid": "e6f69970cfe54c2eaf70afb3cc059947",
-      "skinUrl": "https://textures.minecraft.net/texture/82586c836f3a5b594da42c720077146bcd4c690730034e9a93762f03e96ad869",
-      "skinUpdatedAt": "2026-11-01T22:35:37.856Z",
+      "skinUrl": "https://textures.minecraft.net/texture/228b8fbce3c350db7da23dcf9c51508b093a64f8561398297d03e36eeeff3281",
+      "skinUpdatedAt": "2026-11-27T20:10:47.024Z",
       "restrictedAt": "2026-09-15T14:28:47.797Z"
     },
     "nytsom": {
@@ -408,7 +408,7 @@
       "region": "NA",
       "discordId": "1357539901721153672",
       "uuid": "d227ea93d02b4f85be7c5c7503e150a4",
-      "skinUrl": "https://textures.minecraft.net/texture/2c5b324ddec4017cdc5a94911c9913a98041ae71afb78dc935707a5373a89a98",
+      "skinUrl": "https://textures.minecraft.net/texture/4af06f760edd370319beff5b34f21a6cd3c7ccbfd66e7d96f68b19f8a8485182",
       "restricted": false,
       "restrictReason": null,
       "tiers": {
@@ -416,14 +416,14 @@
       },
       "lastTestedAt": {},
       "lastTestedTier": {},
-      "skinUpdatedAt": "2026-10-25T01:59:28.160Z"
+      "skinUpdatedAt": "2026-11-27T20:10:49.958Z"
     },
     "ddaisyyy": {
       "ign": "ddaisyyy",
       "region": "NA",
       "discordId": "575113506421211146",
       "uuid": "75f6eb2b66604ad09c6d27fe94012373",
-      "skinUrl": "https://textures.minecraft.net/texture/a48f78f537f12c9ab43568df1d20ac942f69bc598fb83804c8b4a1705d2704a4",
+      "skinUrl": "https://textures.minecraft.net/texture/90af8983ec499aefa347eb75c173f89d6ea99418583753452e331e9ae49d5f52",
       "restricted": false,
       "restrictReason": null,
       "tiers": {
@@ -435,7 +435,7 @@
       "lastTestedTier": {
         "Vanilla": "LT3"
       },
-      "skinUpdatedAt": "2026-10-02T21:27:27.006Z"
+      "skinUpdatedAt": "2026-11-27T20:10:50.714Z"
     },
     "vexweb": {
       "ign": "VexWeb",
@@ -500,7 +500,7 @@
       },
       "uuid": "cfa05c8e482d4035be6651b2ad54af57",
       "skinUrl": "https://textures.minecraft.net/texture/c224b2889074b8374b46e156cb40c437b58ce268cbf82ae7f482153a3d392195",
-      "skinUpdatedAt": "2026-09-23T02:19:36.584Z"
+      "skinUpdatedAt": "2026-11-27T23:10:52.280Z"
     },
     "islandinfinland": {
       "ign": "islandinfinland",
@@ -556,26 +556,7 @@
       "lastTestedTier": {
         "Vanilla": "LT4"
       },
-      "skinUpdatedAt": "2026-11-01T22:35:56.087Z"
-    },
-    "lowtiertwo": {
-      "ign": "LowTierTwo",
-      "region": "NA",
-      "discordId": "761017387558371338",
-      "uuid": "790183d8ff52489985ed27fb5473fbc7",
-      "skinUrl": "https://textures.minecraft.net/texture/ee9348f04a55df9da288ed00c7b57f8c43e30175d3519aef2712e09addeb58ac",
-      "restricted": false,
-      "restrictReason": null,
-      "tiers": {
-        "Vanilla": "LT3"
-      },
-      "lastTestedAt": {
-        "Vanilla": "2026-10-01T02:32:22.723Z"
-      },
-      "lastTestedTier": {
-        "Vanilla": "LT3"
-      },
-      "skinUpdatedAt": "2026-11-02T20:47:23.642Z"
+      "skinUpdatedAt": "2026-11-27T23:10:54.559Z"
     },
     "fduw": {
       "ign": "fduw",
@@ -614,30 +595,12 @@
         "Vanilla": "HT3"
       }
     },
-    "mcthundercheeks": {
-      "ign": "McThunderCheeks",
-      "region": "NA",
-      "discordId": "1125535390967795814",
-      "uuid": "ef0e4560cc7549779875e1ff011dfe84",
-      "skinUrl": "https://textures.minecraft.net/texture/bff2e816b8cca693264ccc059572ca64e3dc2ac66a30f7b5fa921351a1997dfc",
-      "restricted": false,
-      "restrictReason": null,
-      "tiers": {
-        "Vanilla": "LT3"
-      },
-      "lastTestedAt": {
-        "Vanilla": "2026-10-02T01:07:20.150Z"
-      },
-      "lastTestedTier": {
-        "Vanilla": "LT3"
-      }
-    },
     "swiifo": {
       "ign": "Swiifo",
       "region": "NA",
       "discordId": "1353881456161853573",
       "uuid": "be187369819e46f9adce8359bd60c634",
-      "skinUrl": "https://textures.minecraft.net/texture/1af9a4e7729e44566d4d0a7cec1c0a9b8a8229b7856b8c6078e2174679f7ceab",
+      "skinUrl": "https://textures.minecraft.net/texture/4029017adc1b54504a3331c9a1659f1f17883d8a5a9662e121bc6438c642efaa",
       "restricted": false,
       "restrictReason": null,
       "tiers": {
@@ -649,7 +612,7 @@
       "lastTestedTier": {
         "Vanilla": "LT4"
       },
-      "skinUpdatedAt": "2026-10-05T04:32:14.342Z"
+      "skinUpdatedAt": "2026-11-28T16:54:20.657Z"
     },
     "euuy": {
       "ign": "euuy",
@@ -668,7 +631,7 @@
       "lastTestedTier": {
         "Vanilla": "LT3"
       },
-      "skinUpdatedAt": "2026-10-12T03:14:47.221Z"
+      "skinUpdatedAt": "2026-11-27T23:10:57.629Z"
     },
     "4x9e": {
       "ign": "4x9e",
@@ -687,25 +650,6 @@
         "Vanilla": "VTL"
       },
       "skinUpdatedAt": "2026-10-10T22:40:26.793Z"
-    },
-    "glitcheddrive": {
-      "ign": "GlitchedDrive",
-      "region": "NA",
-      "discordId": "946807243762970704",
-      "uuid": "7c0c3b939845490e85abf570c3ba9663",
-      "skinUrl": "https://textures.minecraft.net/texture/294dc0b6edff92cb59306210cdf4cab95eabc847b7630182d52b8873e8b25e17",
-      "restricted": false,
-      "restrictReason": null,
-      "tiers": {
-        "Vanilla": "HT3"
-      },
-      "lastTestedAt": {
-        "Vanilla": "2026-10-12T18:25:17.025Z"
-      },
-      "lastTestedTier": {
-        "Vanilla": "HT3"
-      },
-      "skinUpdatedAt": "2026-11-01T22:36:04.129Z"
     },
     "hayden173": {
       "ign": "hayden173",
@@ -731,7 +675,7 @@
       "region": "NA",
       "discordId": "1375652650678353993",
       "uuid": "2c86752c662449e89ed5995994d55ad5",
-      "skinUrl": "https://textures.minecraft.net/texture/9051dcd14e24ce5b31dddee82ccc45c45cc875585fede4b5447b03b512fb9293",
+      "skinUrl": "https://textures.minecraft.net/texture/f8befc175e965c97f79d84803293bd3311c1a2396aeabaf1c06c450189b1bdca",
       "restricted": false,
       "restrictReason": null,
       "tiers": {
@@ -743,41 +687,7 @@
       "lastTestedTier": {
         "Vanilla": "LT3"
       },
-      "skinUpdatedAt": "2026-11-01T22:36:21.949Z"
-    },
-    "luvability": {
-      "ign": "luvability",
-      "region": "EU",
-      "discordId": "1067831639301963786",
-      "uuid": "6c2f4b8cf57f418c85585cb60effaff4",
-      "skinUrl": "https://textures.minecraft.net/texture/6afb08800695b5f564aaf19be0924ecd8d23859484a6b9e2f5f520cc77b09838",
-      "restricted": false,
-      "restrictReason": null,
-      "tiers": {
-        "Vanilla": "HT3"
-      },
-      "lastTestedAt": {},
-      "lastTestedTier": {},
-      "skinUpdatedAt": "2026-11-02T20:47:46.475Z"
-    },
-    "thundercheekfan1": {
-      "ign": "ThunderCheekFan1",
-      "region": "NA",
-      "discordId": "1275547025609326708",
-      "uuid": "a1178de81180491cb923bd0532600dc8",
-      "skinUrl": "https://textures.minecraft.net/texture/38bdde721a1224b53be0fab550bfad648c4b8e567b9c6e87c06710e24dddb9b0",
-      "restricted": false,
-      "restrictReason": null,
-      "tiers": {
-        "Vanilla": "HT3"
-      },
-      "lastTestedAt": {
-        "Vanilla": "2026-10-12T18:43:46.943Z"
-      },
-      "lastTestedTier": {
-        "Vanilla": "HT3"
-      },
-      "skinUpdatedAt": "2026-10-25T02:00:00.161Z"
+      "skinUpdatedAt": "2026-11-27T20:11:04.388Z"
     },
     "trgd": {
       "ign": "trgd",
@@ -797,25 +707,6 @@
         "Vanilla": "HT3"
       },
       "skinUpdatedAt": "2026-10-25T02:00:01.302Z"
-    },
-    "ashlyiv": {
-      "ign": "AshlyIV",
-      "region": "NA",
-      "discordId": "1491843088342323302",
-      "uuid": "6e2500b2d19b4ebbbc0e948e767381c6",
-      "skinUrl": "https://textures.minecraft.net/texture/e0b9bc73f809bff79b1c635cd8747947534efafc16246174a68b55713487e922",
-      "restricted": false,
-      "restrictReason": null,
-      "tiers": {
-        "Vanilla": "LT3"
-      },
-      "lastTestedAt": {
-        "Vanilla": "2026-10-03T00:44:02.349Z"
-      },
-      "lastTestedTier": {
-        "Vanilla": "LT3"
-      },
-      "skinUpdatedAt": "2026-11-02T20:47:54.972Z"
     },
     "notsoxj": {
       "ign": "notsoxj",
@@ -848,36 +739,6 @@
       "uuid": "9ad7d1c7716249da8638d3b0d7cd5372",
       "skinUrl": "https://textures.minecraft.net/texture/c35de2b74303a78db2b690d8626f55a657aacbba5a206356036f8545cbaaa5e9",
       "skinUpdatedAt": "2026-10-25T01:59:33.550Z"
-    },
-    "p1cxzwolfking": {
-      "ign": "P1cxzWolfKing",
-      "region": "NA",
-      "discordId": "1472393448169537738",
-      "uuid": "ff07b44c7ac14534b72066398066fd7f",
-      "skinUrl": "https://textures.minecraft.net/texture/2afcb0811f0f0b593c341b0065ddfd5b6de9442e9fa9f14cd10a1a20cd30e429",
-      "restricted": false,
-      "restrictReason": null,
-      "tiers": {
-        "Vanilla": "HT3"
-      },
-      "lastTestedAt": {},
-      "lastTestedTier": {},
-      "skinUpdatedAt": "2026-10-25T01:59:36.006Z"
-    },
-    "bwxa": {
-      "ign": "bwxa",
-      "region": "NA",
-      "discordId": "558455731695648780",
-      "restricted": false,
-      "restrictReason": null,
-      "tiers": {
-        "Vanilla": "LT2"
-      },
-      "lastTestedAt": {},
-      "lastTestedTier": {},
-      "uuid": "529b80b07caa47429feac140a624ec37",
-      "skinUrl": "https://textures.minecraft.net/texture/510574679542ea4b2be4ef5ab26b003f45bc68b0acc9592021961afcd5a46387",
-      "skinUpdatedAt": "2026-10-25T01:59:36.850Z"
     },
     "thundercheekfan3": {
       "ign": "ThunderCheekFan3",
@@ -928,8 +789,8 @@
       },
       "lastTestedAt": {},
       "uuid": "e997282d79a844289e0636cbcd613253",
-      "skinUrl": "https://textures.minecraft.net/texture/f2701c730ee27bad910a9a9d1b7b2f5839664798cf0100f1f0f4df230233608a",
-      "skinUpdatedAt": "2026-11-02T20:48:16.225Z"
+      "skinUrl": "https://textures.minecraft.net/texture/4a4bd0e59dac27211aac129ca125e5980db5dafd329ce855b0e595903f0e029b",
+      "skinUpdatedAt": "2026-11-27T20:11:13.565Z"
     },
     "treegmd": {
       "ign": "TreeGMD",
@@ -954,7 +815,7 @@
       "region": "NA",
       "discordId": "1245385596516700181",
       "uuid": "f0c151abcecf45aaa1fec6d7e1f202c5",
-      "skinUrl": "https://textures.minecraft.net/texture/fd52344f4ea04fa6a7605c2c83986a4ee1c15e2386ff84e28a4db398d4a1b04d",
+      "skinUrl": "https://textures.minecraft.net/texture/66b42029e067e154e1526c609d4f71c6f8e6417bb231551022feaca37fd99df6",
       "restricted": false,
       "restrictReason": null,
       "tiers": {
@@ -966,7 +827,147 @@
       "lastTestedTier": {
         "Vanilla": "LT3"
       },
-      "skinUpdatedAt": "2026-11-01T22:36:21.072Z"
+      "skinUpdatedAt": "2026-11-27T20:11:15.155Z"
+    },
+    "lantzlantzlantz": {
+      "ign": "lantzlantzlantz",
+      "region": "NA",
+      "discordId": "761017387558371338",
+      "uuid": "790183d8ff52489985ed27fb5473fbc7",
+      "skinUrl": "https://mc-heads.net/avatar/790183d8ff52489985ed27fb5473fbc7/160",
+      "restricted": false,
+      "restrictReason": null,
+      "tiers": {
+        "Vanilla": "LT3"
+      },
+      "lastTestedAt": {
+        "Vanilla": "2026-10-01T02:32:22.723Z"
+      },
+      "lastTestedTier": {
+        "Vanilla": "LT3"
+      },
+      "skinUpdatedAt": "2026-11-28T17:57:39.342Z"
+    },
+    "lljuice": {
+      "ign": "LLJuice",
+      "region": "NA",
+      "discordId": "1125535390967795814",
+      "uuid": "ef0e4560cc7549779875e1ff011dfe84",
+      "skinUrl": "https://textures.minecraft.net/texture/e83481f8bc46d0bbf3b7acec69b10059307656801317515ac118966aedf17013",
+      "restricted": false,
+      "restrictReason": null,
+      "tiers": {
+        "Vanilla": "LT3"
+      },
+      "lastTestedAt": {
+        "Vanilla": "2026-10-02T01:07:20.150Z"
+      },
+      "lastTestedTier": {
+        "Vanilla": "LT3"
+      },
+      "skinUpdatedAt": "2026-11-28T16:54:31.309Z"
+    },
+    "thundercheekfan6": {
+      "ign": "ThunderCheekFan6",
+      "region": "NA",
+      "discordId": "946807243762970704",
+      "uuid": "7c0c3b939845490e85abf570c3ba9663",
+      "skinUrl": "https://textures.minecraft.net/texture/ede96f92cf7a6c1a555ab776a368a90252671439eaa781dde45e3ec44795915b",
+      "restricted": false,
+      "restrictReason": null,
+      "tiers": {
+        "Vanilla": "HT3"
+      },
+      "lastTestedAt": {
+        "Vanilla": "2026-10-12T18:25:17.025Z"
+      },
+      "lastTestedTier": {
+        "Vanilla": "HT3"
+      },
+      "skinUpdatedAt": "2026-11-27T20:11:02.792Z"
+    },
+    "mxyoooooooooo": {
+      "ign": "mxyoooooooooo",
+      "region": "EU",
+      "discordId": "1067831639301963786",
+      "uuid": "6c2f4b8cf57f418c85585cb60effaff4",
+      "skinUrl": "https://textures.minecraft.net/texture/391df18cd46fa6e0ad8589df343794e0ae964c86defd95ee87abb8f4557477f9",
+      "restricted": false,
+      "restrictReason": null,
+      "tiers": {
+        "Vanilla": "HT3"
+      },
+      "lastTestedAt": {},
+      "lastTestedTier": {},
+      "skinUpdatedAt": "2026-11-27T20:11:05.231Z"
+    },
+    "il0vewhitetoes": {
+      "ign": "IL0veWhiteToes",
+      "region": "NA",
+      "discordId": "1275547025609326708",
+      "uuid": "a1178de81180491cb923bd0532600dc8",
+      "skinUrl": "https://textures.minecraft.net/texture/ede96f92cf7a6c1a555ab776a368a90252671439eaa781dde45e3ec44795915b",
+      "restricted": false,
+      "restrictReason": null,
+      "tiers": {
+        "Vanilla": "HT3"
+      },
+      "lastTestedAt": {
+        "Vanilla": "2026-10-12T18:43:46.943Z"
+      },
+      "lastTestedTier": {
+        "Vanilla": "HT3"
+      },
+      "skinUpdatedAt": "2026-11-27T20:11:05.998Z"
+    },
+    "commanderlunar": {
+      "ign": "CommanderLunar",
+      "region": "NA",
+      "discordId": "1491843088342323302",
+      "uuid": "6e2500b2d19b4ebbbc0e948e767381c6",
+      "skinUrl": "https://textures.minecraft.net/texture/e0fae3f7de9ea53ec5076f9cd8d8fccd345b0c8b4d4f7f6ee8c6ed85abf4db5f",
+      "restricted": false,
+      "restrictReason": null,
+      "tiers": {
+        "Vanilla": "LT3"
+      },
+      "lastTestedAt": {
+        "Vanilla": "2026-10-03T00:44:02.349Z"
+      },
+      "lastTestedTier": {
+        "Vanilla": "LT3"
+      },
+      "skinUpdatedAt": "2026-11-27T23:11:10.450Z"
+    },
+    "xsantap1cxz": {
+      "ign": "xSantaP1cxz",
+      "region": "NA",
+      "discordId": "1472393448169537738",
+      "uuid": "ff07b44c7ac14534b72066398066fd7f",
+      "skinUrl": "https://textures.minecraft.net/texture/ede96f92cf7a6c1a555ab776a368a90252671439eaa781dde45e3ec44795915b",
+      "restricted": false,
+      "restrictReason": null,
+      "tiers": {
+        "Vanilla": "HT3"
+      },
+      "lastTestedAt": {},
+      "lastTestedTier": {},
+      "skinUpdatedAt": "2026-11-28T16:54:35.099Z"
+    },
+    "feathera": {
+      "ign": "Feathera",
+      "region": "NA",
+      "discordId": "558455731695648780",
+      "restricted": false,
+      "restrictReason": null,
+      "tiers": {
+        "Vanilla": "LT2"
+      },
+      "lastTestedAt": {},
+      "lastTestedTier": {},
+      "uuid": "529b80b07caa47429feac140a624ec37",
+      "skinUrl": "https://textures.minecraft.net/texture/1bb9311b74fdd89ad2a370601f8568c6f4d257ac8d7ae63bcf3d950a999b5f7c",
+      "skinUpdatedAt": "2026-11-28T16:54:35.848Z"
     }
   }
 }
